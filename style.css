@@ -189,3 +189,16 @@ h1 {
 main {
     height: 1000px;
 }
+#footer{
+    background-color: darkmagenta;
+    display: flex;
+    height: 50px;
+    color: white;
+    font-size: 16px;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+}
+#numero{
+    padding-left: 800px;
+}
